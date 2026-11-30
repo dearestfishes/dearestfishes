@@ -25,7 +25,7 @@ $\color{#166CA6}{\textup{We will thrive and be determined.}}$
   <table>
     <tr>
       <td>
-     <img src="https://64.media.tumblr.com/0599c946e12ae565203f2391ab44a7e3/e9920c8f357ee826-34/s100x200/8c524f17114062962e770f718d9e01464f7b284f.gifv" width="40"> ${\textsf{\color{#1EC2C7} Fish -}}$ ${\textsf{\color{#1EC2C7} Rownan}}$ 
+     <img src="https://64.media.tumblr.com/0599c946e12ae565203f2391ab44a7e3/e9920c8f357ee826-34/s100x200/8c524f17114062962e770f718d9e01464f7b284f.gifv" width="40"> ${\textsf{\color{#1EC2C7} Tofu -}}$ ${\textsf{\color{#1EC2C7} Zest}}$ 
 
   ${\textsf{\color{#0F4694} ANY}}$ ${\textsf{\color{#166CA6} -  ALL}}$ ${\textsf{\color{#0F4694} | 6TEEN }}$ ${\textsf{\color{#166CA6} / ARTIST}}$ 
 
