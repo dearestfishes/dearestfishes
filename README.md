@@ -7,11 +7,6 @@
 $\color{#166CA6}{\textup{We will thrive and be determined.}}$
 </p>
 
-<p align="center">
-<img src="https://i.pinimg.com/736x/ef/27/dc/ef27dc275bb7471c1ab356aabe87afe4.jpg" width="400" align="right">
-</p>
-
-
 
 
 <p align="center">
